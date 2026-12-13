@@ -12,5 +12,22 @@ public class Welcome extends AppCompatActivity {
         setContentView(R.layout.activity_welcome);
     }
 }
+<activity
+            android:name=".Signup"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
 
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Signin"
+            android:exported="false" />
+
+        <activity
+            android:name=".Welcome"
+            android:exported="false" />
+  
 
